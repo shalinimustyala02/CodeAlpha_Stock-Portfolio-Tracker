@@ -5,9 +5,7 @@ stock_prices = {
     "AMZN": 130,
     "MSFT": 320
 }
-
 print("\nWelcome to the Stock Portfolio Tracker!\n")
-
 total_value = 0
 investment_summary = ""
 while True:
@@ -40,10 +38,7 @@ if save == "yes":
         file.write("------- Stock Portfolio Summary -------\n\n")
         file.write(investment_summary)
         file.write(f"\nTotal Portfolio Value: ${total_value}\n")
-
     print(f"Summary saved successfully as '{file_name}'")
-
 else:
     print("Summary not saved.")
-
 print("\nProgram Completed Successfully!")
